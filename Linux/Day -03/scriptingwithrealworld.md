@@ -1,3 +1,27 @@
+**Shell Scripting – Understanding Shebang (#!/bin/bash)**
+
+Scripts are a powerful way to automate tasks in Linux. A shell provides an interface between the user and the operating system. When working in a Linux terminal, users interact with the system through the shell to execute commands. In shell scripting, the shebang (#!/bin/bash) specifies which interpreter should run a script.
+
+Helps the system identify the correct shell for script execution
+Ensures scripts run in the intended environment
+Improves script portability and reliability
+Allows scripts to behave like executable programs
+
+Shebang
+The shebang is a special character sequence placed at the beginning of a script file. It starts with #! and is followed by the path of the interpreter that should run the script. When a script is executed, the operating system reads the shebang line and uses the specified program to interpret the script.
+
+Purpose of Shebang
+The shebang ensures that scripts:
+
+Run in the correct shell or interpreter
+Follow the right language rules
+Behave like executable programs
+Improve portability and reliability
+
+Format of Shebang
+#!/path/to/interpreter
+ 
+ 
  ---
  
 ## Case Study 1: Automating File Backup
