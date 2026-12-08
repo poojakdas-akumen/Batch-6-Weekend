@@ -504,7 +504,9 @@ Docker executes:
 ```bash
 python test.py
 ```
+What happens if there is no cmd and entrypoint??
 
+**If a Dockerfile has neither CMD nor ENTRYPOINT, Docker doesn't know what application or command it should execute when starting the container.**
 ---
 
 # Summary
